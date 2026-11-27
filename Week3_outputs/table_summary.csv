@@ -1,0 +1,7 @@
+Item,Result
+Balanced panel,3097 counties x 3 periods
+"Within-county share of variance, ln home value",13.9%
+rho: pooled -> county FE -> two-way FE (Lee-Yu),0.837 -> 0.649 -> 0.617
+Income spillover: pooled -> two-way FE (Lee-Yu),0.410 -> 0.397
+Max |difference| vs spreg Panel_FE_Lag,1.4e-08
+Mundlak test of random effects,"chi2 = 723.0, p = 0"
