@@ -1,3 +1,5 @@
+<img width="649" height="470" alt="image" src="https://github.com/user-attachments/assets/4008f4b3-693a-4362-ad75-658b04e9d633" />
+
 # Week 3 Guide: Spatial Panel Models
 
 *Companion notes to the Week 3 notebook. Read the [Beginner's Guide](Beginners_Guide_Spatial_Econometrics.md) and the [Week 2 Guide](Week2_Guide_Model_Choice_and_W.md) first if you are new to spatial econometrics.*
